@@ -42,7 +42,7 @@ To use the Option Pricing Algorithm Deployment project, follow these steps:
 
 ## Architecture
 
-<img width="479" alt="image" src="https://github.com/JohnsL-U/Option-Pricing-Algorithm-Deployment/assets/93824716/d729ea2b-c8b3-41ee-b25b-fb89fa28b63c">
+![Architecture](https://github.com/JohnsL-U/Option-Pricing-Algorithm-Deployment/assets/93824716/f7fa8e08-1c01-4df3-933d-c05276722aa4)
 
 
 
